@@ -1,0 +1,193 @@
+{
+  "layers": [
+    {
+      "group": "River",
+      "name": "LilyPads",
+      "category": "Environment",
+      "x": 138,
+      "y": 924,
+      "w": 284,
+      "h": 146
+    },
+    {
+      "group": "Cave",
+      "name": "Crystals",
+      "category": "Environment",
+      "x": 1610,
+      "y": 750,
+      "w": 94,
+      "h": 94
+    },
+    {
+      "group": "Cave",
+      "name": "CaveEntrance",
+      "category": "Environment",
+      "x": 1626,
+      "y": 662,
+      "w": 294,
+      "h": 230
+    },
+    {
+      "group": "River",
+      "name": "WoodenDock",
+      "category": "Environment",
+      "x": 738,
+      "y": 828,
+      "w": 244,
+      "h": 128
+    },
+    {
+      "group": "Farm",
+      "name": "ChickenCoop",
+      "category": "Environment",
+      "x": 1180,
+      "y": 482,
+      "w": 188,
+      "h": 140
+    },
+    {
+      "group": "Farm",
+      "name": "Cottage",
+      "category": "Environment",
+      "x": 544,
+      "y": 280,
+      "w": 584,
+      "h": 348
+    },
+    {
+      "group": "Farm",
+      "name": "CropField",
+      "category": "Environment",
+      "x": 830,
+      "y": 604,
+      "w": 588,
+      "h": 174
+    },
+    {
+      "group": "Farm",
+      "name": "Fence",
+      "category": "Environment",
+      "x": 396,
+      "y": 558,
+      "w": 322,
+      "h": 104
+    },
+    {
+      "group": "Farm",
+      "name": "Lanterns",
+      "category": "Environment",
+      "x": 610,
+      "y": 694,
+      "w": 68,
+      "h": 104
+    },
+    {
+      "group": "Cave",
+      "name": "Rocks",
+      "category": "Environment",
+      "x": 1506,
+      "y": 752,
+      "w": 152,
+      "h": 132
+    },
+    {
+      "group": "Foreground",
+      "name": "WillowTree",
+      "category": "Environment",
+      "x": 0,
+      "y": 0,
+      "w": 758,
+      "h": 822
+    },
+    {
+      "group": "Foreground",
+      "name": "ForegroundVegetation",
+      "category": "Environment",
+      "x": 0,
+      "y": 794,
+      "w": 286,
+      "h": 286
+    },
+    {
+      "group": "Foreground",
+      "name": "Flowers",
+      "category": "Environment",
+      "x": 342,
+      "y": 782,
+      "w": 212,
+      "h": 108
+    },
+    {
+      "group": "Foreground",
+      "name": "Grass",
+      "category": "Environment",
+      "x": 1264,
+      "y": 784,
+      "w": 166,
+      "h": 98
+    },
+    {
+      "group": "River",
+      "name": "WaterBase",
+      "category": "Water",
+      "x": 188,
+      "y": 862,
+      "w": 1732,
+      "h": 218
+    },
+    {
+      "group": "Sky",
+      "name": "Sun",
+      "category": "Backgrounds",
+      "x": 1456,
+      "y": 162,
+      "w": 80,
+      "h": 68
+    },
+    {
+      "group": "Sky",
+      "name": "SkyBackground",
+      "category": "Backgrounds",
+      "x": 662,
+      "y": 0,
+      "w": 1258,
+      "h": 224
+    },
+    {
+      "group": "Midground",
+      "name": "DistantMountains",
+      "category": "Backgrounds",
+      "x": 546,
+      "y": 224,
+      "w": 1374,
+      "h": 88
+    },
+    {
+      "group": "FarBackground",
+      "name": "DistantForest",
+      "category": "Backgrounds",
+      "x": 102,
+      "y": 312,
+      "w": 1818,
+      "h": 100
+    },
+    {
+      "group": "Midground",
+      "name": "Valley",
+      "category": "Backgrounds",
+      "x": 100,
+      "y": 412,
+      "w": 1820,
+      "h": 144
+    },
+    {
+      "group": "Farm",
+      "name": "FarmGround",
+      "category": "Backgrounds",
+      "x": 100,
+      "y": 556,
+      "w": 1820,
+      "h": 358
+    }
+  ]
+}

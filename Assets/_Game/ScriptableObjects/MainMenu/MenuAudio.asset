@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d71cd0104e9c9e04799908ae14f85dcf, type: 3}
+  m_Name: MenuAudio
+  m_EditorClassIdentifier: Willowhaven.MainMenu::Willowhaven.MainMenu.AmbientAudioConfig
+  music:
+    clip: {fileID: 8300000, guid: a5c3c4cd916c6e248998e5952dfe071e, type: 3}
+    gain: 0.65
+  nature:
+  - clip: {fileID: 8300000, guid: d6ea6032b1112a74a8b66f6142461620, type: 3}
+    gain: 0.4
+  - clip: {fileID: 8300000, guid: 8d79c9ab906c2ea4a85b0932f01112ab, type: 3}
+    gain: 0.17
+  - clip: {fileID: 8300000, guid: f5616e48149293249baa6f3cccee330e, type: 3}
+    gain: 0.19
+  - clip: {fileID: 8300000, guid: d351d0c951035e740b66dd95df1c4431, type: 3}
+    gain: 0.38
+  - clip: {fileID: 8300000, guid: be237bb00b2390f4eb8313b22e0a3347, type: 3}
+    gain: 0.24
+  cues:
+  - cue: 0
+    clip: {fileID: 8300000, guid: 1d27fcfe8819d254eb56305c28c9b87b, type: 3}
+  - cue: 1
+    clip: {fileID: 8300000, guid: 9c2b4349267a43745a25a56e524b2d4c, type: 3}
+  - cue: 2
+    clip: {fileID: 8300000, guid: 8ad4094608be18d4bbbfd2a9bd504931, type: 3}
+  - cue: 3
+    clip: {fileID: 8300000, guid: a46351c2bb2f31d47bb5532c2a602723, type: 3}
+  - cue: 4
+    clip: {fileID: 8300000, guid: e1ed49b739b9d884da54af49c1001894, type: 3}
+  - cue: 5
+    clip: {fileID: 8300000, guid: 487f0733dad568b4890ae9dcc2cafc6f, type: 3}
+  - cue: 6
+    clip: {fileID: 8300000, guid: b5b23425a20f042459820ed513a71ca8, type: 3}
+  uiGain: 0.75
+  effectsGain: 0.52

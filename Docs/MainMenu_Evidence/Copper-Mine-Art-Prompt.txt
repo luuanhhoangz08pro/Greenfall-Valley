@@ -1,0 +1,11 @@
+Nguồn ảnh nền hầm mỏ của Greenfall Valley
+
+Ảnh tạo bằng công cụ imagegen tích hợp. Prompt sử dụng nguyên văn dưới đây.
+
+Use case: stylized-concept
+Asset type: one original edge-to-edge 16:9 loading backdrop for the pixel art RPG Greenfall Valley. Render only the environment art, with NO text, logos, interface, frame, progress bar, characters, or snow. The attached screenshot informs only the relationship of a small warm opening inside a large cool cavern.
+
+Create the entrance to Greenfall Valley's old copper mine at blue hour. A crooked oak-frame hoist stands over a welcoming amber light at a timbered adit, in the right-middle of the scene (roughly 65% across, 48% down). A curving narrow mine track comes out of the adit and runs along a wet rock ledge toward the lower left. The cave opens to a glimpse of misty fir tops at far left. Slate-blue rock shelves, deep spruce green moss, copper highlights on the rails, and one or two quiet turquoise mineral seams. A small amber pool of light catches the wet ledge, surrounded by broad cool atmospheric shadows. Use an asymmetric, readable silhouette and keep the upper central area softly shaded for a logo to drop in later. Bottom 15% can be darker rock and water for in-game status text.
+
+Medium: meticulously hand-placed 16-bit/32-bit pixel art environment, a consistent visible low-resolution pixel grid, composed as 480×270 art scaled up with crisp nearest-neighbor edges. Use chunky deliberate pixel clusters, restrained dithering, natural rock shapes and broad painterly color masses translated into tiles. Artful cozy adventure game, no vector-flat look, no photorealism, no bloom fog that obliterates pixels. Camera wide fixed composition. No black bars or fake screenshot borders.
+

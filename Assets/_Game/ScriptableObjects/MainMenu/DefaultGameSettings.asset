@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0c872d6a6073fb4e80d8d172e28c758, type: 3}
+  m_Name: DefaultGameSettings
+  m_EditorClassIdentifier: Willowhaven.MainMenu::Willowhaven.MainMenu.DefaultMenuSettings
+  values:
+    master: 0.9
+    music: 0.72
+    effects: 0.7
+    ambient: 0.65
+    ui: 0.75
+    muted: 0
+    fullscreen: 1
+    width: 0
+    height: 0
+    vsync: 1
+    frameLimit: 60
+    reducedMotion: 0
+    environmentQuality: 2
+    english: 0
+  copyright: 

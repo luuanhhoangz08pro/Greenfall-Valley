@@ -1,0 +1,5 @@
+{
+  "name": "Willowhaven.MainMenu",
+  "rootNamespace": "Willowhaven.MainMenu",
+  "references": ["UnityEngine.UI", "Unity.TextMeshPro", "Unity.InputSystem", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Universal.2D.Runtime"]
+}

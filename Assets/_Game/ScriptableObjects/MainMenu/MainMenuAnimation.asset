@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ce3b031a46dee54dbb5b6bedc4b883f, type: 3}
+  m_Name: MainMenuAnimation
+  m_EditorClassIdentifier: Willowhaven.MainMenu::Willowhaven.MainMenu.MainMenuAnimationConfig
+  tempo: 1
+  waterStrength: 0.77
+  waterfallStrength: 0.72
+  lightFlicker: 0.72
+  sway: 1
+  drift: 1
+  fireflyGlow: 0.7
+  skyShift: 0.6
+  shootingStarInterval: 25
+  silverFish:
+  - {fileID: 21300000, guid: 3e8846fdff064aa409f5ae5081829e0f, type: 3}
+  - {fileID: 21300000, guid: c3c86249f078aa546a08539f42f09496, type: 3}
+  goldFish:
+  - {fileID: 21300000, guid: 568099b1434bf3e45b24d0cc1e9aa692, type: 3}
+  - {fileID: 21300000, guid: 13ea933a728c71841b5337e0601c037d, type: 3}

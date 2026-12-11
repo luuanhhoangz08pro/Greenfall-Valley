@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0fbd96dbf9c16474d890f451c561c14a, type: 3}
+  m_Name: WillowhavenTheme
+  m_EditorClassIdentifier: Willowhaven.MainMenu::Willowhaven.MainMenu.MenuTheme
+  textFont: {fileID: 11400000, guid: 6b8b55ec70438f040a838f0c4676d80b, type: 2}
+  titleFont: {fileID: 11400000, guid: 6b8b55ec70438f040a838f0c4676d80b, type: 2}
+  logo: {fileID: 21300000, guid: 043244e96ccf8dc4896219d06c7490d0, type: 3}
+  parchment: {fileID: 21300000, guid: 400bfaa94ef65cc45980c441e630971b, type: 3}
+  frame: {fileID: 21300000, guid: 7f95b38ce54d2054db0cb9c8235fec33, type: 3}
+  card: {fileID: 21300000, guid: cbe49b36af447f542946fcffca62c238, type: 3}
+  field: {fileID: 21300000, guid: 8d04ddf653238354c863429e3a6e1303, type: 3}
+  track: {fileID: 21300000, guid: 5c2d63d895ddf8d458173a5b8ee57f39, type: 3}
+  knob: {fileID: 21300000, guid: f1503143f43be2a438590f49431b81ff, type: 3}
+  wood: {fileID: 21300000, guid: 763cc4dfc4885df4f9c4330c7b0fbb64, type: 3}
+  woodHover: {fileID: 21300000, guid: ca766aab15c309a42b58078684acdab1, type: 3}
+  woodDown: {fileID: 21300000, guid: 59283c141295c7246a0a4268678b3623, type: 3}
+  woodFocus: {fileID: 21300000, guid: ecc087715796b0845b0906bec473105a, type: 3}
+  disabled: {fileID: 21300000, guid: 2ca22974a66ef0b43a24bc4b6e3aabe8, type: 3}
+  gold: {fileID: 21300000, guid: 24551929f633a3a4fb2bfab754ca82cf, type: 3}
+  goldHover: {fileID: 21300000, guid: 2dc9c9397dd2ba54d86a6291e93e81e4, type: 3}
+  goldDown: {fileID: 21300000, guid: 7249260f6abd3dd4b87021dd76916df2, type: 3}
+  goldFocus: {fileID: 21300000, guid: a88e59d4b82ca624fb1516dfb4f01537, type: 3}
+  danger: {fileID: 21300000, guid: c21b75dd50d0cdb47b7f8c054becd394, type: 3}
+  dangerHover: {fileID: 21300000, guid: ebf278fccb329ef4a97e4f3579086bf0, type: 3}
+  dangerDown: {fileID: 21300000, guid: b9b25ad2b0eefbb44a8f0ce823602481, type: 3}
+  dangerFocus: {fileID: 21300000, guid: c929241942fb8044f87383e4accb277f, type: 3}
+  navigation:
+    normal: {fileID: 0}
+    hover: {fileID: 21300000, guid: 18656ae101874fc8aa8d2dd4a0338232, type: 3}
+    pressed: {fileID: 21300000, guid: caa728096761409aa615e35b4c750b19, type: 3}
+    selected: {fileID: 21300000, guid: 529fd8147874455887b595aab65e849f, type: 3}
+  playPrimary:
+    normal: {fileID: 0}
+    hover: {fileID: 21300000, guid: 18656ae101874fc8aa8d2dd4a0338232, type: 3}
+    pressed: {fileID: 21300000, guid: caa728096761409aa615e35b4c750b19, type: 3}
+    selected: {fileID: 21300000, guid: 529fd8147874455887b595aab65e849f, type: 3}
+  navigationDisabled: {fileID: 0}
+  navigationText: {fileID: 2100000, guid: 59448260361c42558e8d50e2df418ceb, type: 2}
+  sprout: {fileID: 21300000, guid: 0e1c8ae4cc725ac49bb41f8331c81bc8, type: 3}
+  play: {fileID: 21300000, guid: 6a5f889385355b646bbf5ef353ce93d2, type: 3}
+  load: {fileID: 21300000, guid: c1acfc87197bcd040bea929be984e35c, type: 3}
+  settings: {fileID: 21300000, guid: ede4afeb3bbe277428b1b5b19e0332b4, type: 3}
+  exit: {fileID: 21300000, guid: b1fab2c9f9b535841844cd00bf167232, type: 3}
+  delete: {fileID: 21300000, guid: cc0d40ed7ddadf54792a89fd977f97ae, type: 3}
+  calendar: {fileID: 21300000, guid: 8f6b56918d44afe49b750fb5b8edb0ab, type: 3}
+  location: {fileID: 21300000, guid: f1878634a60d83b448ad3998906b32e4, type: 3}
+  clock: {fileID: 21300000, guid: e380f96052e18c34191b11f91d7726c7, type: 3}
+  mute: {fileID: 21300000, guid: 6d65f0dc35a87a448b9f72f6e2cce5de, type: 3}
+  sound: {fileID: 21300000, guid: 64b34e293b4dfc84882eddae49c7dc12, type: 3}
+  check: {fileID: 21300000, guid: 03215198b4951524ab9bec93bd5dc305, type: 3}
+  arrow: {fileID: 21300000, guid: bffd85619848c71469888df208f4857a, type: 3}
+  star: {fileID: 21300000, guid: 34307d626dae82343a26e86194dec7d1, type: 3}
+  vignette: {fileID: 21300000, guid: 8250f4f0127ca4541a9eb08ef66f9f7c, type: 3}
+  glow: {fileID: 21300000, guid: 9ae181b7f2394bd44af7ea557e475aa4, type: 3}
+  traveler: {fileID: 21300000, guid: 3f5cd512b179bf948a34993b29c33f16, type: 3}
+  openBook: {fileID: 21300000, guid: 58b44985cd625d245b03636d409d8c9d, type: 3}
+  bookField: {fileID: 21300000, guid: 56b6ca45c7f79ea439201bf36e910aa3, type: 3}
+  bookPhotoMount: {fileID: 21300000, guid: a905081b2193db54dbb27bd47943f440, type: 3}
+  bookBookmark: {fileID: 21300000, guid: 3b4cb028ce7aa00458d50496bb8f1e43, type: 3}
+  journalPhotoMount: {fileID: 21300000, guid: 3d5a2fee0f1cb51408fcd8a11a37aedc, type: 3}
+  journalIndexSlip: {fileID: 21300000, guid: d78604a40b39b5841a9f04abd05ed719, type: 3}
+  journalScrollTrack: {fileID: 21300000, guid: 8c7e2b94b130faf4eb3ed6e9b4809392, type: 3}
+  journalScrollThumb: {fileID: 21300000, guid: b18e06d1819d30440b02ff838b1ccfa8, type: 3}
+  journeyLetter: {fileID: 21300000, guid: 84b3e2472c404a23952aac56e91470bb, type: 3}
+  settingsBoard: {fileID: 21300000, guid: be9fc368921b4899a5a68d48fd653111, type: 3}
+  paperNotice: {fileID: 21300000, guid: 7281d9f11b534666af7d573559aeeed8, type: 3}
+  cream: {r: 1, g: 0.94, b: 0.83, a: 1}
+  goldInk: {r: 0.98, g: 0.77, b: 0.43, a: 1}
+  muted: {r: 0.85, g: 0.74, b: 0.63, a: 1}
+  ink: {r: 0.24, g: 0.125, b: 0.087, a: 1}
+  dangerInk: {r: 1, g: 0.64, b: 0.55, a: 1}
